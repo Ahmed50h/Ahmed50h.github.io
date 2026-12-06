@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض أعمالي ومشاريعي</title>
+    <!-- خط تجوال من Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- شريط التنقل العلوي -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">بصمتي<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">نبذة عني</a></li>
+                    <li><a href="#projects">أعمالي</a></li>
+                    <li><a href="#contact">تواصل معي</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" class="theme-btn" aria-label="تبديل المظهر">🌙</button>
+        </div>
+    </header>
+
+    <!-- الواجهة الرئيسية (Hero Section) -->
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="badge">مرحباً بك في مساحتي الرقمية</span>
+            <h1>أهلاً، أنا <span class="highlight">حطابي أحمد</span></h1>
+            <p>مطور مشاريع تقنية، باحث وكاتب، ومهتم ببناء الحلول الإبداعية والأنظمة الذكية. هنا أشارك خلاصة تجاربي، مؤلفاتي، ومشاريعي المتنوعة.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">استكشف أعمالي</a>
+                <a href="#contact" class="btn secondary-btn">تواصل معي</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم نبذة عني -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">نبذة عني</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>أجمع بين الخلفية الإدارية والتقنية، وأشغف بتحويل الأفكار إلى مشاريع ملموسة سواء في مجال البرمجة، الإلكترونيات وإنترنت الأشياء، أو التأليف وصناعة المحتوى المعرفي.</p>
+                </div>
+                <div class="skills-box">
+                    <h3>مجالات الاهتمام والمهارات</h3>
+                    <div class="skills-tags">
+                        <span>تطوير الويب (HTML/CSS/JS)</span>
+                        <span>Python & SQL</span>
+                        <span>إنترنت الأشياء (IoT & ESP32)</span>
+                        <span>التأليف وصناعة المحتوى</span>
+                        <span>إدارة المشاريع والموارد</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم معرض الأعمال والمشاريع -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title">أعمالي ومشاريعي</h2>
+            
+            <!-- أزرار التصفية (الفلترة) -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="tech">برمجة وتقنية</button>
+                <button class="filter-btn" data-filter="books">مؤلفات وكتب</button>
+                <button class="filter-btn" data-filter="business">مشاريع ومنصات</button>
+            </div>
+
+            <!-- شبكة المشاريع -->
+            <div class="projects-grid">
+                
+                <!-- بطاقة مشروع 1 -->
+                <article class="project-card" data-category="books">
+                    <div class="card-badge">مؤلفات</div>
+                    <h3>كتاب جيمنازيوم العقل</h3>
+                    <p>كتاب يضم 100 لغز وتحدٍ ذهني ومنطقي مصمم لتنشيط التفكير التحليلي والإبداعي.</p>
+                    <div class="card-tags">
+                        <span>ألغاز ومنطق</span>
+                        <span>تأليف</span>
+                    </div>
+                    <a href="#" class="card-link" target="_blank">معاينة المشروع ←</a>
+                </article>
+
+                <!-- بطاقة مشروع 2 -->
+                <article class="project-card" data-category="tech">
+                    <div class="card-badge">تقنية</div>
+                    <h3>محطة رصد جوي ذكية (IoT)</h3>
+                    <p>نظام استشعار متكامل مبني على متحكمات ESP32 لمراقبة الطقس والظروف البيئية عن بُعد.</p>
+                    <div class="card-tags">
+                        <span>ESP32</span>
+                        <span>MQTT</span>
+                        <span>Home Assistant</span>
+                    </div>
+                    <a href="#" class="card-link" target="_blank">تفاصيل المشروع ←</a>
+                </article>
+
+                <!-- بطاقة مشروع 3 -->
+                <article class="project-card" data-category="business">
+                    <div class="card-badge">منصات</div>
+                    <h3>منصة بصمات وعقول</h3>
+                    <p>منصة معرفية وتعليمية تفاعلية تقدم محتوى مبسطاً وأدوات مساعدة للطلاب والمهتمين.</p>
+                    <div class="card-tags">
+                        <span>Web App</span>
+                        <span>محتوى تعليمي</span>
+                    </div>
+                    <a href="#" class="card-link" target="_blank">زيارة المنصة ←</a>
+                </article>
+
+                <!-- بطاقة مشروع 4 -->
+                <article class="project-card" data-category="tech">
+                    <div class="card-badge">برمجة</div>
+                    <h3>دليل المضافات الغذائية التفاعلي</h3>
+                    <p>تطبيق ويب سريع للبحث الفوري عن رموز المضافات الغذائية (E-numbers) ومعرفة خصائصها.</p>
+                    <div class="card-tags">
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#" class="card-link" target="_blank">تجربة الأداة ←</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <section id="contact" class="contact section">
+        <div class="container contact-box">
+            <h2 class="section-title">تواصل معي</h2>
+            <p>هل لديك فكرة مشروع، استفسار، أو رغبة في التعاون؟ يسعدني تواصلك.</p>
+            <div class="social-links">
+                <a href="mailto:example@email.com" class="btn primary-btn">راسلني عبر البريد</a>
+                <a href="#" class="btn secondary-btn" target="_blank">GitHub</a>
+                <a href="#" class="btn secondary-btn" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer>
+        <p>© <span id="year"></span> جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
